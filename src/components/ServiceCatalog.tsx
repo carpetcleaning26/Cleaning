@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import RemoteImage from '@/components/RemoteImage';
-import { SERVICES } from '@/data/cleaningData';
+import { SERVICES } from '@/data/canberraData';
 import { Sparkles, ArrowRight, ShieldCheck, Armchair, Layers, Droplets, Grid, Bed, Bug } from 'lucide-react';
 import { motion } from 'framer-motion';
 
