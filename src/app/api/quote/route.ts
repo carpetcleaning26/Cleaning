@@ -57,18 +57,20 @@ export async function POST(req: Request) {
 
     const notificationEmail = process.env.NOTIFICATION_EMAIL_TO || 'info@canberracarpetcleaningdeals.com.au';
 
-    // Send emails asynchronously
-    sendMail({
-      to: notificationEmail,
-      subject: `⚡ New Quote Request: ${referenceId} - ${customerName}`,
-      html: generateAdminQuoteEmail(quoteDoc),
-    });
-
-    sendMail({
-      to: email,
-      subject: `Booking Request Confirmation - Canberra Carpet Cleaning Deals (${referenceId})`,
-      html: generateCustomerQuoteEmail(quoteDoc),
-    });
+    // Await emails before returning so serverless functions (e.g. Vercel) don't terminate early
+    await Promise.allSettled([
+      sendMail({
+        to: notificationEmail,
+        replyTo: email,
+        subject: `⚡ New Quote Request: ${referenceId} - ${customerName}`,
+        html: generateAdminQuoteEmail(quoteDoc),
+      }),
+      sendMail({
+        to: email,
+        subject: `Booking Request Confirmation - Canberra Carpet Cleaning Deals (${referenceId})`,
+        html: generateCustomerQuoteEmail(quoteDoc),
+      }),
+    ]);
 
     return NextResponse.json({
       success: true,

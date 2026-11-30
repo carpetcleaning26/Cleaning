@@ -17,11 +17,12 @@ export interface SendEmailOptions {
   subject: string;
   html: string;
   text?: string;
+  replyTo?: string;
 }
 
 export async function sendMail(options: SendEmailOptions): Promise<boolean> {
-  // If SMTP password is placeholder/unconfigured, log gracefully in dev
-  if (!pass || pass === 'demo_app_password') {
+  // If SMTP credentials are placeholder/unconfigured, log gracefully in dev
+  if (!user || !pass || pass === 'demo_app_password') {
     console.log(`[Mailer Mock] Email to ${options.to} | Subject: ${options.subject}`);
     return true;
   }
@@ -30,6 +31,7 @@ export async function sendMail(options: SendEmailOptions): Promise<boolean> {
     await transporter.sendMail({
       from: `"Canberra Carpet Cleaning Deals" <${user}>`,
       to: options.to,
+      replyTo: options.replyTo,
       subject: options.subject,
       html: options.html,
       text: options.text || options.subject,

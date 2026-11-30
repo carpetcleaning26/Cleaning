@@ -46,8 +46,9 @@ export async function POST(req: Request) {
 
     const notificationEmail = process.env.NOTIFICATION_EMAIL_TO || 'info@canberracarpetcleaningdeals.com.au';
 
-    sendMail({
+    await sendMail({
       to: notificationEmail,
+      replyTo: email,
       subject: `📩 Website Contact Message from ${name}`,
       html: generateContactEmail(contactDoc),
     });
