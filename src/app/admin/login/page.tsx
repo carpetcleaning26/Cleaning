@@ -41,9 +41,11 @@ export default function AdminLoginPage() {
       <div className="w-full max-w-md bg-white border border-slate-200 rounded-3xl p-8 shadow-xl space-y-6">
         
         <div className="text-center space-y-2">
-          <div className="w-14 h-14 rounded-2xl bg-sky-50 text-[#0284c7] flex items-center justify-center mx-auto border border-sky-100 shadow-xs">
-            <ShieldCheck className="w-7 h-7 text-[#0284c7]" />
-          </div>
+          <img
+            src="/images/logo/canberra-logo.png"
+            alt="Canberra Carpet Cleaning Deals"
+            className="h-14 w-auto object-contain mx-auto"
+          />
           <h1 className="text-2xl font-black text-slate-900 tracking-tight">Canberra Cleaners Admin</h1>
           <p className="text-xs text-slate-500 font-medium">Sign in to manage bookings, quote requests & services.</p>
         </div>

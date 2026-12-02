@@ -70,7 +70,7 @@ export default function Footer() {
             <RemoteImage
               src={BUSINESS_INFO.logos.white}
               alt={BUSINESS_INFO.name}
-              className="h-10 w-auto object-contain"
+              className="h-14 w-auto object-contain"
               fallbackSrc="/images/hero-carpet.png"
             />
           </Link>

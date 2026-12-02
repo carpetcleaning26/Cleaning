@@ -24,13 +24,11 @@ export default async function AdminLayout({ children }: { children: React.ReactN
         <div className="p-6 space-y-6">
           
           <div className="flex items-center gap-3 border-b border-slate-100 pb-4">
-            <div className="w-9 h-9 rounded-xl bg-sky-50 text-[#0284c7] flex items-center justify-center border border-sky-200 font-bold">
-              <ShieldCheck className="w-5 h-5 text-[#0284c7]" />
-            </div>
-            <div>
-              <div className="text-xs font-black text-slate-900">Canberra Cleaners</div>
-              <div className="text-[10px] text-[#10b981] font-bold uppercase tracking-wider">Admin Portal</div>
-            </div>
+            <img
+              src="/images/logo/canberra-logo.png"
+              alt="Canberra Carpet Cleaning Deals"
+              className="h-10 w-auto object-contain"
+            />
           </div>
 
           <nav className="space-y-1 text-xs font-bold">

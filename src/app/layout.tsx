@@ -54,7 +54,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "LocalBusiness",
               "name": "Canberra Carpet Cleaning Deals",
-              "image": "https://canberracarpetcleaningdeals.com.au/assets/images/main-logo.png",
+              "image": "https://canberracarpetcleaningdeals.com.au/images/logo/canberra-logo.png",
               "telephone": "0481 734 225",
               "email": "info@canberracarpetcleaningdeals.com.au",
               "address": {

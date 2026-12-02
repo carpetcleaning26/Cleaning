@@ -56,9 +56,9 @@ export const BUSINESS_INFO = {
   rating: "5.0★",
   reviewCount: "80+",
   logos: {
-    main: "/images/logo/logo-white-bg.png",
-    alt: "/images/logo/logo-blue-bg.png",
-    white: "/images/logo/logo-green-bg.png"
+    main: "/images/logo/canberra-logo.png",
+    alt: "/images/logo/canberra-logo.png",
+    white: "/images/logo/canberra-logo.png"
   }
 };
 

@@ -93,7 +93,7 @@ export default function Header() {
           <RemoteImage
             src={BUSINESS_INFO.logos.main}
             alt={BUSINESS_INFO.name}
-            className="h-10 sm:h-12 w-auto object-contain"
+            className="h-11 sm:h-14 w-auto object-contain"
             fallbackSrc="/images/hero-carpet.png"
           />
         </Link>
